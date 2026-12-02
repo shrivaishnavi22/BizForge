@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #030407;
+  --color-sidebar: #08090D;
+  --color-card: #101116;
+  --color-surface: #15161C;
+  --color-edge: #29251A;
+  --color-gold: #D4AF37;
+  --color-gold-light: #E8C66A;
+  --color-gold-hover: #F5D98B;
+  --color-fg: #F5F5F5;
+  --color-muted: #A1A1AA;
+}
+
+/* Reset body margin — Tailwind's preflight handles most of this */
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Custom scrollbar for the dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #08090D;
+}
+::-webkit-scrollbar-thumb {
+  background: #29251A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
